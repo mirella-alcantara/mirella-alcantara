@@ -24,7 +24,8 @@ Oi! Eu sou a **Taiane Mirella** ✦ estudante de **Análise e Desenvolvimento de
 
 Gosto de criar coisas que dá vontade de abrir de novo: interfaces bonitas, joguinhos em **pixel art** e ferramentas que deixam o estudo e o trabalho mais leves. Meus projetos favoritos misturam código com estética: um pomodoro onde a personagem luta contra yōkais enquanto você estuda, e um painel 3D que transforma sessões de IA em reinos flutuantes.
 
-- 🌙 &nbsp;**Agora:** construindo a Global Solution da faculdade e brincando com agentes de IA
+- 🌙 &nbsp;**Agora:** brincando com agentes de IA e criando novos reinos em pixel art
+- 🏆 &nbsp;**Concluí:** a Global Solution 2026 da FIAP com o **Meu Tempo**, onde fiz o back-end em Java e Python
 - 🔮 &nbsp;**Aprendendo:** Java, Python, banco de dados e tudo de front-end
 - 🦋 &nbsp;**Amo:** Obsidian, pixel art, temas escuros e um bom lo-fi
 - 💌 &nbsp;**Fale comigo sobre:** front-end, gamificação, produtividade e projetos criativos
@@ -63,24 +64,75 @@ Gosto de criar coisas que dá vontade de abrir de novo: interfaces bonitas, jogu
 
 <img src="assets/h-projetos.svg" alt="Reinos em destaque" width="100%">
 
-### ⏱ Global Solution FIAP 2026 · Meu Tempo
+<div align="center">
 
-<a href="https://github.com/TDB-challenge/meu-tempo"><img align="left" src="assets/card-meutempo.svg" width="46%" alt="Projeto 03: Meu Tempo, mobilidade urbana acessível desenvolvida em equipe na Global Solution da FIAP"></a>
+### ⏱ Meu Tempo · a cidade no seu ritmo
 
-**Meu Tempo · a cidade no seu ritmo.** Plataforma de mobilidade urbana acessível (tema *CitizenTech*, ODS 11) feita em equipe de 5 pessoas na turma 1TDSPB. Ela oferece travessia com tempo extra no semáforo, apoio de embarque no Metrô/CPTM, registro de barreiras na rua e painéis para agentes, operadores da CET e coordenação.
+<img src="https://img.shields.io/badge/status-conclu%C3%ADdo_%E2%9C%93-FFB6D5?style=flat-square&labelColor=0d0714">
+<img src="https://img.shields.io/badge/FIAP-Global_Solution_2026%2F2-B57BFF?style=flat-square&labelColor=0d0714">
+<img src="https://img.shields.io/badge/meu_papel-back--end-FFB6D5?style=flat-square&labelColor=0d0714">
+<img src="https://img.shields.io/badge/equipe-5_pessoas_%C2%B7_1TDSPB-B57BFF?style=flat-square&labelColor=0d0714">
 
-**🔧 Minha contribuição no back-end**
+<a href="https://github.com/TDB-challenge/meu-tempo"><img src="assets/card-meutempo.svg" width="48%" alt="Projeto 03: Meu Tempo, mobilidade urbana acessível da Global Solution FIAP 2026, concluído"></a>
+&nbsp;
+<img src="assets/arquitetura-meutempo.svg" width="48%" alt="Arquitetura do back-end: Pessoa abstrata com Cidadao e Funcionario; Funcionario com AgenteEstacao, OperadorCET e Coordenador; Equipamento abstrato com Elevador e EscadaRolante; mais 9 entidades">
 
-- ☕ **Java (POO):** modelagem do domínio em `br.com.fiap.entities` (18 classes), com herança (`Pessoa` → `Cidadao` / `Funcionario` → `AgenteEstacao`, `OperadorCET`, `Coordenador`; `Equipamento` → `Elevador`, `EscadaRolante`), classes abstratas, encapsulamento e polimorfismo em `validarSenhaInstitucional()` e `tipoPessoa()`
-- ✅ **Regras de negócio:** validação de pessoa idosa (RG + 60 anos) e PcD (CIN) em `DocumentoIdentificacao`, aprovação da travessia pelo tempo de verde em `Semaforo` / `SolicitacaoTravessia` (+15 s), ciclo do chamado de apoio (aguardando → aprovado → funcionário a caminho → concluído) e status dos elevadores e escadas
-- 🤖 **IARA:** interpretação de intenções por palavras-chave com pontuação (sem acentos, palavra inteira) e respostas que já abrem o serviço pedido
-- 📊 **Relatório administrativo** com percentual de ocorrências resolvidas e menu interativo em `JOptionPane`
-- 🐍 **Python:** a mesma lógica em console, com funções, listas paralelas, `match/case`, menus por perfil (cidadão, agente, operador, coordenador), controle de acesso por perfil e gráfico de barras em texto
+<sub>Plataforma de mobilidade urbana acessível (<i>CitizenTech</i> · ODS 11) para pessoas com deficiência, pessoas idosas e com mobilidade reduzida.</sub>
 
-<sub>No front-end também fiz o áudio de sinalização da travessia, os textos do serviço, a navegação de app no celular e os ícones do menu.</sub>
+</div>
 
-<br clear="left">
+#### 🔧 Minha contribuição no back-end
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**☕ Java · orientação a objetos**
+
+- Modelei o domínio em **18 classes** (`br.com.fiap.entities`)
+- **Herança** e **classes abstratas**: `Pessoa`, `Funcionario`, `Equipamento`
+- **Polimorfismo** em `validarSenhaInstitucional()` e `tipoPessoa()`
+- **Encapsulamento** com getters/setters e validações
+- Menu interativo com `JOptionPane` e `LocalDate`
+
+</td>
+<td width="50%" valign="top">
+
+**🐍 Python · lógica no console**
+
+- A mesma regra de negócio com **funções** e **listas**
+- Menus com `match/case` e **painel por perfil**
+- **Controle de acesso**: cidadão, agente, operador e coordenador
+- **Relatório** com gráfico de barras em texto
+- Validação de entradas e senhas
+
+</td>
+</tr>
+</table>
+
+<details open>
+<summary><b>✦ Regras de negócio que implementei</b></summary>
 <br>
+
+| Serviço | Como funciona |
+| :--- | :--- |
+| 🪪 **Validação de necessidade** | Pessoa idosa: RG com 60 anos ou mais · PcD: CIN com indicação PcD. Só com a validação os serviços são liberados |
+| 🚦 **Travessia assistida** | O pedido é aceito se o verde dos carros tiver mais de 7 s e o cruzamento tiver suporte, e o pedestre ganha **+15 s** |
+| 🚇 **Apoio no Metrô/CPTM** | Ciclo do chamado: *aguardando* → *aprovado* → *funcionário a caminho* → *concluído*, ou *recusado* com mensagem |
+| 🛗 **Elevadores e escadas** | O agente alterna entre *operando* e *em manutenção*, e o sistema registra quem alterou |
+| 🛠️ **Zeladoria urbana** | Ocorrência por categoria, que o operador da CET marca como resolvida |
+| 🤖 **Assistente IARA** | Entende a fala por palavras-chave com pontuação (sem acentos, palavra inteira) e já abre o serviço pedido |
+| 📊 **Relatório** | Totais de atendimentos e percentual de ocorrências resolvidas para a coordenação |
+
+</details>
+
+<sub>🎨 No front-end também fiz o áudio de sinalização da travessia, os textos do serviço, a navegação de app no celular e os ícones do menu.</sub>
+
+<br>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 🦋 Projetos pessoais
 
 <div align="center">
   <a href="https://github.com/mirella-alcantara/dojo-do-foco"><img src="assets/card-dojo.svg" width="48%" alt="Projeto 01: Dojo do Foco, pomodoro de estudos em pixel art japonesa"></a>

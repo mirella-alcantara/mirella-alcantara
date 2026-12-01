@@ -63,6 +63,25 @@ Gosto de criar coisas que dá vontade de abrir de novo: interfaces bonitas, jogu
 
 <img src="assets/h-projetos.svg" alt="Reinos em destaque" width="100%">
 
+### ⏱ Global Solution FIAP 2026 · Meu Tempo
+
+<a href="https://github.com/TDB-challenge/meu-tempo"><img align="left" src="assets/card-meutempo.svg" width="46%" alt="Projeto 03: Meu Tempo, mobilidade urbana acessível desenvolvida em equipe na Global Solution da FIAP"></a>
+
+**Meu Tempo · a cidade no seu ritmo.** Plataforma de mobilidade urbana acessível (tema *CitizenTech*, ODS 11) feita em equipe de 5 pessoas na turma 1TDSPB. Ela oferece travessia com tempo extra no semáforo, apoio de embarque no Metrô/CPTM, registro de barreiras na rua e painéis para agentes, operadores da CET e coordenação.
+
+**🔧 Minha contribuição no back-end**
+
+- ☕ **Java (POO):** modelagem do domínio em `br.com.fiap.entities` (18 classes), com herança (`Pessoa` → `Cidadao` / `Funcionario` → `AgenteEstacao`, `OperadorCET`, `Coordenador`; `Equipamento` → `Elevador`, `EscadaRolante`), classes abstratas, encapsulamento e polimorfismo em `validarSenhaInstitucional()` e `tipoPessoa()`
+- ✅ **Regras de negócio:** validação de pessoa idosa (RG + 60 anos) e PcD (CIN) em `DocumentoIdentificacao`, aprovação da travessia pelo tempo de verde em `Semaforo` / `SolicitacaoTravessia` (+15 s), ciclo do chamado de apoio (aguardando → aprovado → funcionário a caminho → concluído) e status dos elevadores e escadas
+- 🤖 **IARA:** interpretação de intenções por palavras-chave com pontuação (sem acentos, palavra inteira) e respostas que já abrem o serviço pedido
+- 📊 **Relatório administrativo** com percentual de ocorrências resolvidas e menu interativo em `JOptionPane`
+- 🐍 **Python:** a mesma lógica em console, com funções, listas paralelas, `match/case`, menus por perfil (cidadão, agente, operador, coordenador), controle de acesso por perfil e gráfico de barras em texto
+
+<sub>No front-end também fiz o áudio de sinalização da travessia, os textos do serviço, a navegação de app no celular e os ícones do menu.</sub>
+
+<br clear="left">
+<br>
+
 <div align="center">
   <a href="https://github.com/mirella-alcantara/dojo-do-foco"><img src="assets/card-dojo.svg" width="48%" alt="Projeto 01: Dojo do Foco, pomodoro de estudos em pixel art japonesa"></a>
   &nbsp;

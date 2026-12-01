@@ -115,9 +115,7 @@ Gosto de criar coisas que dá vontade de abrir de novo: interfaces bonitas, jogu
 
 <a href="https://github.com/mirella-alcantara"><img src="https://img.shields.io/badge/GitHub-mirella--alcantara-FFB6D5?style=for-the-badge&logo=github&logoColor=FFB6D5&labelColor=0d0714"></a>
 <a href="https://dojodofoco.com"><img src="https://img.shields.io/badge/Dojo_do_Foco-jogar-B57BFF?style=for-the-badge&logo=firebase&logoColor=B57BFF&labelColor=0d0714"></a>
-<!-- Descomente e coloque seu link:
-<a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-conectar-FFB6D5?style=for-the-badge&logo=linkedin&logoColor=FFB6D5&labelColor=0d0714"></a>
--->
+<a href="https://www.linkedin.com/in/taiane-mirella"><img src="https://img.shields.io/badge/LinkedIn-conectar-FFB6D5?style=for-the-badge&logo=linkedin&logoColor=FFB6D5&labelColor=0d0714"></a>
 
 <br><br>
 

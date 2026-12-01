@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="divisor">
+<style>
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.bf{animation:fly 9s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translate(0,0)}25%{transform:translate(14px,-12px)}50%{transform:translate(4px,-24px)}75%{transform:translate(-12px,-10px)}}
+.wl,.wr{animation:flap .5s ease-in-out infinite alternate;transform-origin:0 0}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+.wr{animation-name:flapr}
+@keyframes flapr{from{transform:scaleX(-1)}to{transform:scaleX(-.35)}}
+.spk{animation:spk 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spk{0%,100%{opacity:.5;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+</style>
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#FFB6D5" stop-opacity="0"/><stop offset=".5" stop-color="#FFB6D5"/><stop offset="1" stop-color="#FFB6D5" stop-opacity="0"/></linearGradient></defs>
+<line x1="40" y1="20" x2="860" y2="20" stroke="url(#l)" stroke-width="1.4"/>
+<path d="M380.0,20 q35,-14 70,0 q35,14 70,0" fill="none" stroke="#B57BFF" stroke-opacity=".7"/>
+<path class="spk" d="M450.0,7 Q452.34,17.66 463.0,20 Q452.34,22.34 450.0,33 Q447.66,22.34 437.0,20 Q447.66,17.66 450.0,7Z" fill="#FFB6D5"/><path class="spk" d="M360.0,14 Q361.08,18.92 366.0,20 Q361.08,21.08 360.0,26 Q358.92,21.08 354.0,20 Q358.92,18.92 360.0,14Z" fill="#B57BFF"/><path class="spk" d="M540.0,14 Q541.08,18.92 546.0,20 Q541.08,21.08 540.0,26 Q538.92,21.08 534.0,20 Q538.92,18.92 540.0,14Z" fill="#B57BFF"/>
+<circle cx="310.0" cy="20" r="2" fill="#FFB6D5"/><circle cx="590.0" cy="20" r="2" fill="#FFB6D5"/>
+</svg>

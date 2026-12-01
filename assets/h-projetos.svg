@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="Reinos em destaque">
+<style>
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.bf{animation:fly 9s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translate(0,0)}25%{transform:translate(14px,-12px)}50%{transform:translate(4px,-24px)}75%{transform:translate(-12px,-10px)}}
+.wl,.wr{animation:flap .5s ease-in-out infinite alternate;transform-origin:0 0}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+.wr{animation-name:flapr}
+@keyframes flapr{from{transform:scaleX(-1)}to{transform:scaleX(-.35)}}
+.spk{animation:spk 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spk{0%,100%{opacity:.5;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+</style>
+<defs>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#ffe3f0"/><stop offset="1" stop-color="#FFB6D5"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#FFB6D5"/><stop offset="1" stop-color="#FFB6D5" stop-opacity="0"/></linearGradient>
+<filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path class="spk" d="M22,17 Q24.34,27.66 35,30 Q24.34,32.34 22,43 Q19.66,32.34 9,30 Q19.66,27.66 22,17Z" fill="#FFB6D5"/>
+<text x="48" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="url(#t)" filter="url(#g)">Reinos em destaque</text>
+<text x="890" y="40" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#B57BFF" fill-opacity=".8">プロジェクト</text>
+<line x1="48" y1="54" x2="890" y2="54" stroke="url(#l)" stroke-width="1.2"/>
+</svg>

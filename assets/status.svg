@@ -27,7 +27,7 @@
 <line x1="0" y1="54" x2="900" y2="54" stroke="#FFB6D5" stroke-opacity=".4"/>
 <g transform="translate(26 15)"><rect width="24" height="24" rx="6" fill="none" stroke="#FFB6D5"/><text x="12" y="17" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="15" fill="#FFB6D5">!</text></g>
 <text x="62" y="33" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" letter-spacing="4" fill="#fff">[ SISTEMA ]  JANELA DE STATUS</text>
-<text x="874" y="33" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#B57BFF">sincronizado 2026-12-10</text>
+<text x="874" y="33" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#B57BFF">sincronizado 2026-12-11</text>
 
 <!-- coluna esquerda -->
 <text x="44" y="96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#B57BFF">NOME</text>
